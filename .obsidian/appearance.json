@@ -9,7 +9,6 @@
   "cssTheme": "Minimal",
   "translucency": false,
   "enabledCssSnippets": [
-    "minimal-tabs",
     "shard-sienna",
     "workspace-no-borders"
   ]

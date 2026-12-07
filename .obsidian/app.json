@@ -6,8 +6,8 @@
   "readableLineLength": true,
   "promptDelete": false,
   "propertiesInDocument": "hidden",
-  "newFileLocation": "current",
-  "newFileFolderPath": "archive",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notes",
   "showIndentGuide": true,
   "autoConvertHtml": true,
   "attachmentFolderPath": "./attachments",
@@ -41,5 +41,6 @@
   "foldHeading": false,
   "foldIndent": true,
   "vimMode": false,
-  "livePreview": true
+  "livePreview": true,
+  "newLinkFormat": "shortest"
 }
