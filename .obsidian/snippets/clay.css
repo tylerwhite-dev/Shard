@@ -1,10 +1,10 @@
 /* Minimal defines both properties on :root. */
 @container style(--ribbon-animation-duration) and style(--focus-animation-duration) {
     /*
-    Shard Sienna for the Minimal theme.
+    Clay for the Minimal theme.
     */
 
-    /* Sienna Cotton */
+    /* Clay Cotton */
     body.theme-light {
         --bg1: #faf6ee;
         --bg2: #f3ede1;
@@ -42,7 +42,7 @@
         --tag-background: rgb(184 90 58 / 11%);
     }
 
-    /* Sienna Espresso */
+    /* Clay Espresso */
     body.theme-dark {
         --bg1: #24211d;
         --bg2: #1d1a17;
@@ -120,57 +120,5 @@
         --tag-color: var(--ax2);
     }
 
-    /*
-    Sienna Terracotta is the default.
-    Keep only one of the CSS presets below uncommented.
-    */
-
-    /* Sienna Olive */
-    /*body.theme-light {
-    --ax3: #4f6d58;
-    --ax2: #3e5746;
-    --hl1: rgb(79 109 88 / 18%);
-    --tag-background: rgb(79 109 88 / 12%);
-  }
-
-  body.theme-dark {
-    --ax3: #7ca387;
-    --ax2: #92b89d;
-    --hl1: rgb(124 163 135 / 24%);
-    --tag-background: rgb(124 163 135 / 16%);
-  }*/
-
-    /* Sienna Ochre */
-    /*
-  body.theme-light {
-    --ax3: #a67526;
-    --ax2: #8a5f1b;
-    --hl1: rgb(166 117 38 / 20%);
-    --tag-background: rgb(166 117 38 / 13%);
-  }
-
-  body.theme-dark {
-    --ax3: #d4a14a;
-    --ax2: #e3b462;
-    --hl1: rgb(212 161 74 / 24%);
-    --tag-background: rgb(212 161 74 / 16%);
-  }
-  */
-
-    /* Sienna Slate Ink */
-    /*
-  body.theme-light {
-    --ax3: #3d5a73;
-    --ax2: #2e465b;
-    --hl1: rgb(61 90 115 / 18%);
-    --tag-background: rgb(61 90 115 / 11%);
-  }
-
-  body.theme-dark {
-    --ax3: #7399ba;
-    --ax2: #8bb0cf;
-    --hl1: rgb(115 153 186 / 24%);
-    --tag-background: rgb(115 153 186 / 16%);
-  }
-  */
+    /* Terracotta is the default; enable at most one separate accent snippet. */
 }

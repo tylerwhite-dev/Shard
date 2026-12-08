@@ -1,0 +1,16 @@
+/* Enable alongside clay. Use only one accent snippet at a time. */
+@container style(--ribbon-animation-duration) and style(--focus-animation-duration) {
+    body.theme-light.theme-light {
+        --ax3: #66785a;
+        --ax2: #526249;
+        --hl1: rgb(102 120 90 / 18%);
+        --tag-background: rgb(102 120 90 / 12%);
+    }
+
+    body.theme-dark.theme-dark {
+        --ax3: #a3b493;
+        --ax2: #b7c8a7;
+        --hl1: rgb(163 180 147 / 24%);
+        --tag-background: rgb(163 180 147 / 16%);
+    }
+}

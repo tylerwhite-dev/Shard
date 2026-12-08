@@ -9,7 +9,7 @@
   "cssTheme": "Minimal",
   "translucency": false,
   "enabledCssSnippets": [
-    "shard-sienna",
-    "workspace-no-borders"
+    "workspace-no-borders",
+    "clay"
   ]
 }
