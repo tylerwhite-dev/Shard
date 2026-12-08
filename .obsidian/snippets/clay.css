@@ -42,42 +42,42 @@
         --tag-background: rgb(184 90 58 / 11%);
     }
 
-    /* Clay Espresso */
+    /* Clay Ash */
     body.theme-dark {
-        --bg1: #24211d;
-        --bg2: #1d1a17;
-        --bg3: rgb(235 226 211 / 6%);
-        --ui1: #363029;
-        --ui2: #453d33;
-        --ui3: #5c5144;
-        --tx1: #ebe2d3;
-        --tx2: #a89d8e;
-        --tx3: #756b5e;
-        --tx4: #dfd5c5;
-        --ax3: #d97b59;
-        --ax2: #e68f6f;
-        --hl1: rgb(217 123 89 / 24%);
-        --hl2: rgb(212 161 74 / 24%);
+        --bg1: #272522;
+        --bg2: #22201e;
+        --bg3: rgb(230 226 220 / 6%);
+        --ui1: #3b3834;
+        --ui2: #4a4640;
+        --ui3: #625c54;
+        --tx1: #e8e3dc;
+        --tx2: #aaa39a;
+        --tx3: #7e7770;
+        --tx4: #dcd6ce;
+        --ax3: #ce846b;
+        --ax2: #db987f;
+        --hl1: rgb(206 132 107 / 24%);
+        --hl2: rgb(197 160 102 / 24%);
         --sp1: var(--bg1);
 
-        --color-base-05: #2a2621;
-        --color-base-10: #2c2823;
-        --color-base-25: #2b2722;
-        --color-base-50: #665c50;
-        --background-secondary-alt: #2b2722;
-        --background-modifier-active-hover: rgb(235 226 211 / 10%);
-        --background-modifier-form-field: #2a2621;
+        --color-base-05: #302d29;
+        --color-base-10: #322f2b;
+        --color-base-25: #312e2a;
+        --color-base-50: #6b645c;
+        --background-secondary-alt: #312e2a;
+        --background-modifier-active-hover: rgb(230 226 220 / 10%);
+        --background-modifier-form-field: #302d29;
         --background-modifier-box-shadow: rgb(0 0 0 / 35%);
-        --interactive-normal: #2f2a24;
-        --interactive-hover: #3a342c;
+        --interactive-normal: #35312d;
+        --interactive-hover: #403b36;
         --text-error: #e06c6c;
         --text-success: #7ca387;
         --text-warning: #d4a14a;
-        --code-background: #2c2823;
-        --blockquote-background-color: rgb(43 39 34 / 65%);
-        --table-header-background: #2c2721;
-        --background-table-rows: rgb(43 39 34 / 45%);
-        --tag-background: rgb(217 123 89 / 16%);
+        --code-background: #322f2b;
+        --blockquote-background-color: rgb(49 46 42 / 65%);
+        --table-header-background: #322e2a;
+        --background-table-rows: rgb(49 46 42 / 45%);
+        --tag-background: rgb(206 132 107 / 16%);
     }
 
     body:is(.theme-light, .theme-dark) {
