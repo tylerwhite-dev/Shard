@@ -10,6 +10,7 @@
   "translucency": false,
   "enabledCssSnippets": [
     "no-workspace-borders",
-    "clay"
+    "clay",
+    "note-width"
   ]
 }

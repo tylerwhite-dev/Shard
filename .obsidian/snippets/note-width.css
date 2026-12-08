@@ -1,0 +1,6 @@
+/* Set the note content width as a percentage of its pane. */
+:root body {
+  --line-width: min(72%, 840px);
+  --max-width: 72%;
+  --file-line-width: min(72%, 840px);
+}
