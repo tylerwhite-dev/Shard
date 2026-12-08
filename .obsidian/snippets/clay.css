@@ -119,6 +119,4 @@
         --table-row-alt-background: var(--background-table-rows);
         --tag-color: var(--ax2);
     }
-
-    /* Terracotta is the default; enable at most one separate accent snippet. */
 }
