@@ -11,6 +11,7 @@
   "enabledCssSnippets": [
     "no-workspace-borders",
     "clay",
-    "note-width"
+    "note-width",
+    "matching-sidebar-colors"
   ]
 }
